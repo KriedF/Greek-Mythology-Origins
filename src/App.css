@@ -17,6 +17,12 @@
   --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 }
 
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
 body {
   font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
   background-color: var(--bg-color);
@@ -26,7 +32,7 @@ body {
 
 /* ===== App Layout ===== */
 .app {
-  min-height: 100vh;
+  height: 100vh;
   display: flex;
   flex-direction: column;
 }
@@ -241,11 +247,18 @@ body {
   position: relative;
   display: flex;
   flex-direction: column;
+  min-height: 400px;
 }
 
 .map-container {
   flex: 1;
   position: relative;
+  min-height: 300px;
+}
+
+.map-container .leaflet-container {
+  height: 100%;
+  width: 100%;
 }
 
 .map-popup {
